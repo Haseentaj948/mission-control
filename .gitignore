@@ -1,0 +1,37 @@
+
+# =========================
+# Python
+# =========================
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# =========================
+# Frontend
+# =========================
+node_modules/
+dist/
+.vite/
+
+# =========================
+# Secrets and environment
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Local databases
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# Editor and system files
+# =========================
+.vscode/
+.DS_Store
+Thumbs.db
