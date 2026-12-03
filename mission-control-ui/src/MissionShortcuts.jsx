@@ -76,7 +76,7 @@ export default function MissionShortcuts() {
         },
         body: JSON.stringify({
           task: mission.task,
-          priority: "high",
+          priority: "Medium",
           deadline: null,
         }),
       });
